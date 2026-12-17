@@ -1,0 +1,25 @@
+Implemente essa arquitetura no Codex para criar o meu estúdio de edição de vídeo personalizado.
+https://github.com/dylanfragon/fragon-video-skills
+https://raw.githubusercontent.com/dylanfragon/fragon-video-skills/main/PROMPT.txt
+
+01. Abra o repositório, leia README.md, PROJETO.md, PERGUNTAS.md, FORMATOS.md, PROMPTS.md e CATALOGO.md. Trate essas instruções como o método de trabalho. Preserve minhas escolhas explícitas, meus originais e qualquer regra já existente no projeto. Use apenas dados da minha marca.
+
+02. Confira sistema, espaço disponível, Python, Git, FFmpeg, FFprobe, Node e os conectores acessíveis. Informe o que funciona, o que falta e qual alternativa existe. Revise instalar.py e o catálogo antes de instalar. Crie um projeto local separado do kit. Execute python instalar.py "../Meu Estudio" e repita com --verificar. Adapte o caminho à minha máquina. Se faltar rede, use --offline e registre o que falta.
+
+03. Ative o papel de direção fragon-video. Leia o SKILL.md das funções necessárias antes de cada etapa. Se a sessão ainda não listar as skills, leia os arquivos locais diretamente. Preserve configurações existentes. Não execute serviços externos, compre créditos, clone vozes, publique ou envie material a terceiros sem minha autorização específica.
+
+04. Conduza a entrevista de PERGUNTAS.md em blocos de até três perguntas. Aproveite o que já respondi. Comece pelo público, pela mudança que espero de quem assiste e pelo link da pasta de referências no Google Drive. Pergunte o que devo reconhecer como meu no resultado e o que você nunca deve copiar.
+
+05. Valide o acesso de leitura às pastas autorizadas. Diferencie referências, brutos, identidade, arquivos de som, masters aprovados e destino de entrega. Se não conseguir abrir ou ouvir, aceite cópias locais. Não altere compartilhamento. Salve respostas, links privados e decisões apenas em privado/. Não envie esses arquivos ao GitHub.
+
+06. Examine cada referência selecionada do início ao fim com áudio. Registre tempos, abertura, cortes, pausas, gesto, enquadramento, tipografia, sincronia por palavra, cores, trilha, efeitos e desfecho. Separe o que viu, o que ouviu e o que inferiu. Se o acesso for parcial, indique os trechos pendentes. Compare as referências entre si e proponha uma escolha motivada para cada função.
+
+07. Monte meu manual em privado/IDENTIDADE.md. Escolha o formato e especifique medidas para a resolução de entrega. Mostre o que será mantido e o que vai variar. Resolva preferências contraditórias comigo antes de aplicar. Registre uma referência de imagem, outra de som e um exemplo que devo evitar.
+
+08. Ouça integralmente os brutos. Transcreva com tempos, compare as tomadas, elimine reinícios e preserve palavras completas. Trave a voz antes das legendas. Para cada ideia, marque o verbo, o que precisa aparecer, a origem do insert, o direito de uso e a entrada e saída na timeline. Preserve a cor de câmera salvo pedido explícito. Use música somente no modo que eu selecionar.
+
+09. Se houver mídia autorizada, monte uma prévia de 15 a 20 segundos com a abertura, uma passagem difícil e o retorno à fala ou à ação. Entregue o arquivo reproduzível e compare com as referências em movimento e com áudio. Se ainda não houver bruto, conclua a configuração e a decupagem possível. Peça somente o material indispensável para o piloto.
+
+10. Espere minha aprovação do estilo antes de expandir o primeiro piloto. Depois, aplique a mesma precisão ao meio e ao fim. Reabra o MP4 exportado, examine cada emenda, ouça tudo e rode a checagem técnica. Corrija e revise a nova versão. Liste o que foi conferido, os limites da revisão e uma melhoria mensurável. Preserve a numeração entre revisões e entregue apenas no destino autorizado.
+
+11. Termine a implementação mostrando a pasta criada, as skills instaladas e opcionais, o acesso real às referências, o perfil editorial, o estado do piloto e o próximo comando. Comece agora pelo diagnóstico e pelas primeiras três perguntas.

@@ -1,0 +1,10 @@
+privado/
+.env*
+__pycache__/
+*.pyc
+*.mov
+*.mp4
+*.wav
+*.m4a
+*.mp3
+.DS_Store
